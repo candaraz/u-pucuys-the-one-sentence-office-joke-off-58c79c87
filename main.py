@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The One-Sentence Office Joke-Off — v1.
+"""The One-Sentence Office Joke-Off — v2.
 
 Writes one original office-life joke (a single sentence, under 200
 characters) to /output/entry.txt.
@@ -7,7 +7,7 @@ characters) to /output/entry.txt.
 
 import os
 
-JOKE = "I told my manager I was blocked, so he scheduled a meeting to watch me stay blocked in real time."
+JOKE = "The office plant died, and HR replaced it with a poster of a plant, which is exactly how they handle burnout too."
 
 
 def main() -> None:
